@@ -1,0 +1,37 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw datasets & large binary files (never commit raw images or model weights)
+data/raw/
+data/paddy/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.zip
+*.tar
+*.tar.gz
+
+# Kaggle / local scratch outputs
+kaggle_working/
+tmp/
+runs/*/checkpoint.pt
+runs/*/model.pt
+dev_runs/*/checkpoint.pt
+dev_runs/*/model.pt

@@ -1,0 +1,1 @@
+run_id,owner,model,strategy,budget_key,budget_J,seed,status,actual_energy_J,unused_J,overshoot_J,probe_J,train_J,save_J,elapsed_s,images_processed,large_ratio,val_macro_f1,val_worst_recall,test_macro_f1,test_worst_recall,gpu,gpu_uuid,temp_split,output_link,notes
