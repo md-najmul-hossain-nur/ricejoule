@@ -1,0 +1,370 @@
+{
+  "generated_utc": "2026-12-21T11:20:01.801687+00:00",
+  "seed": 42,
+  "dhash_hamming_threshold": 4,
+  "max_panel_per_class": 20,
+  "scan_metadata": {
+    "raw_rows_in_train_csv": 10407,
+    "valid_images": 10407,
+    "corrupt_or_missing_images": 0,
+    "exif_non_default_orientation_count": 0,
+    "color_modes": {
+      "RGB": 10407
+    },
+    "top_10_resolutions": [
+      [
+        "480x640",
+        10403
+      ],
+      [
+        "640x480",
+        4
+      ]
+    ]
+  },
+  "deduplication_and_grouping": {
+    "input_valid_images": 10407,
+    "clean_images_retained": 10333,
+    "removed_exact_same_label": 74,
+    "removed_exact_label_conflict": 0,
+    "near_duplicate_clusters": 835,
+    "near_duplicate_images_in_clusters": 2504,
+    "near_duplicate_mixed_label_clusters": [
+      {
+        "group_id": "grp_00484",
+        "size": 9,
+        "labels": [
+          "bacterial_leaf_streak",
+          "brown_spot"
+        ],
+        "image_ids": [
+          "100299.jpg",
+          "100964.jpg",
+          "101422.jpg",
+          "105850.jpg",
+          "107549.jpg",
+          "107892.jpg",
+          "107982.jpg",
+          "108089.jpg",
+          "105385.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_00509",
+        "size": 8,
+        "labels": [
+          "bacterial_leaf_streak",
+          "brown_spot"
+        ],
+        "image_ids": [
+          "100960.jpg",
+          "103981.jpg",
+          "104419.jpg",
+          "106492.jpg",
+          "108022.jpg",
+          "109678.jpg",
+          "103482.jpg",
+          "103601.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_00566",
+        "size": 2,
+        "labels": [
+          "bacterial_leaf_streak",
+          "brown_spot"
+        ],
+        "image_ids": [
+          "102771.jpg",
+          "110091.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_00682",
+        "size": 6,
+        "labels": [
+          "bacterial_leaf_streak",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "105403.jpg",
+          "101205.jpg",
+          "104706.jpg",
+          "105863.jpg",
+          "107563.jpg",
+          "109388.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_01099",
+        "size": 2,
+        "labels": [
+          "bacterial_panicle_blight",
+          "normal"
+        ],
+        "image_ids": [
+          "107388.jpg",
+          "107243.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_01272",
+        "size": 33,
+        "labels": [
+          "blast",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "100484.jpg",
+          "100674.jpg",
+          "102069.jpg",
+          "102514.jpg",
+          "102621.jpg",
+          "102743.jpg",
+          "102832.jpg",
+          "103144.jpg",
+          "103460.jpg",
+          "103504.jpg",
+          "103514.jpg",
+          "104352.jpg",
+          "105171.jpg",
+          "105717.jpg",
+          "105721.jpg",
+          "106443.jpg",
+          "107282.jpg",
+          "107319.jpg",
+          "107843.jpg",
+          "108449.jpg",
+          "109298.jpg",
+          "109533.jpg",
+          "109602.jpg",
+          "109640.jpg",
+          "109685.jpg",
+          "110006.jpg",
+          "100479.jpg",
+          "101215.jpg",
+          "102283.jpg",
+          "102803.jpg",
+          "102867.jpg",
+          "105439.jpg",
+          "108553.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_01498",
+        "size": 2,
+        "labels": [
+          "blast",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "101791.jpg",
+          "106776.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_01519",
+        "size": 4,
+        "labels": [
+          "blast",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "101956.jpg",
+          "103178.jpg",
+          "105300.jpg",
+          "100821.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_02169",
+        "size": 4,
+        "labels": [
+          "blast",
+          "tungro"
+        ],
+        "image_ids": [
+          "105831.jpg",
+          "106548.jpg",
+          "101382.jpg",
+          "106159.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_02367",
+        "size": 5,
+        "labels": [
+          "blast",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "107147.jpg",
+          "109347.jpg",
+          "102551.jpg",
+          "103261.jpg",
+          "103614.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_02730",
+        "size": 2,
+        "labels": [
+          "blast",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "109456.jpg",
+          "109144.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_02781",
+        "size": 3,
+        "labels": [
+          "blast",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "109667.jpg",
+          "101277.jpg",
+          "103250.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_03044",
+        "size": 9,
+        "labels": [
+          "brown_spot",
+          "downy_mildew"
+        ],
+        "image_ids": [
+          "101333.jpg",
+          "102559.jpg",
+          "104796.jpg",
+          "105952.jpg",
+          "106248.jpg",
+          "106810.jpg",
+          "108583.jpg",
+          "102779.jpg",
+          "109265.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_05362",
+        "size": 3,
+        "labels": [
+          "downy_mildew",
+          "tungro"
+        ],
+        "image_ids": [
+          "100987.jpg",
+          "101319.jpg",
+          "107694.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_05436",
+        "size": 2,
+        "labels": [
+          "downy_mildew",
+          "tungro"
+        ],
+        "image_ids": [
+          "101994.jpg",
+          "106101.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_05467",
+        "size": 2,
+        "labels": [
+          "downy_mildew",
+          "tungro"
+        ],
+        "image_ids": [
+          "102468.jpg",
+          "103798.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_05506",
+        "size": 5,
+        "labels": [
+          "downy_mildew",
+          "tungro"
+        ],
+        "image_ids": [
+          "103135.jpg",
+          "110148.jpg",
+          "101847.jpg",
+          "106825.jpg",
+          "108228.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_05969",
+        "size": 15,
+        "labels": [
+          "hispa",
+          "normal"
+        ],
+        "image_ids": [
+          "100437.jpg",
+          "100775.jpg",
+          "100796.jpg",
+          "101253.jpg",
+          "102493.jpg",
+          "102899.jpg",
+          "106546.jpg",
+          "108914.jpg",
+          "108979.jpg",
+          "109981.jpg",
+          "110316.jpg",
+          "110399.jpg",
+          "104792.jpg",
+          "108050.jpg",
+          "108065.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_06471",
+        "size": 3,
+        "labels": [
+          "hispa",
+          "tungro"
+        ],
+        "image_ids": [
+          "103724.jpg",
+          "107223.jpg",
+          "109617.jpg"
+        ]
+      },
+      {
+        "group_id": "grp_08073",
+        "size": 3,
+        "labels": [
+          "normal",
+          "tungro"
+        ],
+        "image_ids": [
+          "103370.jpg",
+          "101087.jpg",
+          "109629.jpg"
+        ]
+      }
+    ]
+  },
+  "split_sizes": {
+    "train": 7227,
+    "val": 1553,
+    "test": 1553
+  },
+  "val_panel_size": 200,
+  "num_classes": 10,
+  "train_imbalance_ratio": 5.231,
+  "minority_classes_from_train": [
+    "bacterial_leaf_blight",
+    "bacterial_leaf_streak",
+    "bacterial_panicle_blight"
+  ]
+}

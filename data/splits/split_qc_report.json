@@ -1,0 +1,314 @@
+{
+  "passed": true,
+  "summary": {
+    "split_dir": "/kaggle/working/ricejoule_splits",
+    "splits": {
+      "train": {
+        "count": 7227,
+        "ratio": 0.6994
+      },
+      "val": {
+        "count": 1553,
+        "ratio": 0.1503
+      },
+      "test": {
+        "count": 1553,
+        "ratio": 0.1503
+      }
+    },
+    "classes": {
+      "bacterial_leaf_blight": {
+        "train": 329,
+        "val": 71,
+        "test": 71,
+        "total": 471,
+        "train_pct": 4.55,
+        "is_minority_train": true
+      },
+      "bacterial_leaf_streak": {
+        "train": 266,
+        "val": 57,
+        "test": 57,
+        "total": 380,
+        "train_pct": 3.68,
+        "is_minority_train": true
+      },
+      "bacterial_panicle_blight": {
+        "train": 234,
+        "val": 51,
+        "test": 51,
+        "total": 336,
+        "train_pct": 3.24,
+        "is_minority_train": true
+      },
+      "blast": {
+        "train": 1209,
+        "val": 260,
+        "test": 259,
+        "total": 1728,
+        "train_pct": 16.73,
+        "is_minority_train": false
+      },
+      "brown_spot": {
+        "train": 667,
+        "val": 143,
+        "test": 143,
+        "total": 953,
+        "train_pct": 9.23,
+        "is_minority_train": false
+      },
+      "dead_heart": {
+        "train": 999,
+        "val": 215,
+        "test": 215,
+        "total": 1429,
+        "train_pct": 13.82,
+        "is_minority_train": false
+      },
+      "downy_mildew": {
+        "train": 432,
+        "val": 93,
+        "test": 93,
+        "total": 618,
+        "train_pct": 5.98,
+        "is_minority_train": false
+      },
+      "hispa": {
+        "train": 1111,
+        "val": 239,
+        "test": 239,
+        "total": 1589,
+        "train_pct": 15.37,
+        "is_minority_train": false
+      },
+      "normal": {
+        "train": 1224,
+        "val": 262,
+        "test": 263,
+        "total": 1749,
+        "train_pct": 16.94,
+        "is_minority_train": false
+      },
+      "tungro": {
+        "train": 756,
+        "val": 162,
+        "test": 162,
+        "total": 1080,
+        "train_pct": 10.46,
+        "is_minority_train": false
+      }
+    },
+    "total_images": 10333,
+    "num_classes": 10,
+    "train_imbalance_ratio": 5.231,
+    "minority_classes_defined_from_train": [
+      "bacterial_leaf_blight",
+      "bacterial_leaf_streak",
+      "bacterial_panicle_blight"
+    ],
+    "val_panel_size": 200
+  },
+  "checks": [
+    {
+      "check": "train: schema has ('image_id', 'label', 'path')",
+      "status": "PASS",
+      "detail": "OK"
+    },
+    {
+      "check": "train: non-empty",
+      "status": "PASS",
+      "detail": "7227 rows"
+    },
+    {
+      "check": "train: no null/empty required fields",
+      "status": "PASS",
+      "detail": "0 rows with empty required fields"
+    },
+    {
+      "check": "val: schema has ('image_id', 'label', 'path')",
+      "status": "PASS",
+      "detail": "OK"
+    },
+    {
+      "check": "val: non-empty",
+      "status": "PASS",
+      "detail": "1553 rows"
+    },
+    {
+      "check": "val: no null/empty required fields",
+      "status": "PASS",
+      "detail": "0 rows with empty required fields"
+    },
+    {
+      "check": "test: schema has ('image_id', 'label', 'path')",
+      "status": "PASS",
+      "detail": "OK"
+    },
+    {
+      "check": "test: non-empty",
+      "status": "PASS",
+      "detail": "1553 rows"
+    },
+    {
+      "check": "test: no null/empty required fields",
+      "status": "PASS",
+      "detail": "0 rows with empty required fields"
+    },
+    {
+      "check": "train: no duplicate image_id within split",
+      "status": "PASS",
+      "detail": "0 duplicates found"
+    },
+    {
+      "check": "train: no duplicate path within split",
+      "status": "PASS",
+      "detail": "0 duplicates found"
+    },
+    {
+      "check": "val: no duplicate image_id within split",
+      "status": "PASS",
+      "detail": "0 duplicates found"
+    },
+    {
+      "check": "val: no duplicate path within split",
+      "status": "PASS",
+      "detail": "0 duplicates found"
+    },
+    {
+      "check": "test: no duplicate image_id within split",
+      "status": "PASS",
+      "detail": "0 duplicates found"
+    },
+    {
+      "check": "test: no duplicate path within split",
+      "status": "PASS",
+      "detail": "0 duplicates found"
+    },
+    {
+      "check": "leakage (image_id): train \u2229 val == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (image_id): train \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (image_id): val \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (path): train \u2229 val == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (path): train \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (path): val \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (group_id): train \u2229 val == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (group_id): train \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (group_id): val \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (sha256): train \u2229 val == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (sha256): train \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (sha256): val \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (phash): train \u2229 val == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (phash): train \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "leakage (phash): val \u2229 test == 0",
+      "status": "PASS",
+      "detail": "0 overlapping values"
+    },
+    {
+      "check": "train: ratio near 0.70 (\u00b10.03)",
+      "status": "PASS",
+      "detail": "actual=0.6994 (7227/10333)"
+    },
+    {
+      "check": "val: ratio near 0.15 (\u00b10.03)",
+      "status": "PASS",
+      "detail": "actual=0.1503 (1553/10333)"
+    },
+    {
+      "check": "test: ratio near 0.15 (\u00b10.03)",
+      "status": "PASS",
+      "detail": "actual=0.1503 (1553/10333)"
+    },
+    {
+      "check": "classes: val matches train class set",
+      "status": "PASS",
+      "detail": "train=10, val=10"
+    },
+    {
+      "check": "classes: test matches train class set",
+      "status": "PASS",
+      "detail": "train=10, test=10"
+    },
+    {
+      "check": "stratification: class proportion drift <= 0.025",
+      "status": "PASS",
+      "detail": "max drift=0.0007"
+    },
+    {
+      "check": "val_panel: strict subset of val.csv",
+      "status": "PASS",
+      "detail": "0 panel IDs not in val.csv"
+    },
+    {
+      "check": "val_panel: zero overlap with train/test",
+      "status": "PASS",
+      "detail": "train_overlap=0, test_overlap=0"
+    },
+    {
+      "check": "val_panel: <= 20 images per class",
+      "status": "PASS",
+      "detail": "counts={'bacterial_leaf_blight': 20, 'bacterial_leaf_streak': 20, 'bacterial_panicle_blight': 20, 'blast': 20, 'brown_spot': 20, 'dead_heart': 20, 'downy_mildew': 20, 'hispa': 20, 'normal': 20, 'tungro': 20}"
+    },
+    {
+      "check": "filesystem: all image paths exist",
+      "status": "PASS",
+      "detail": "0 missing files"
+    }
+  ],
+  "warnings": []
+}
